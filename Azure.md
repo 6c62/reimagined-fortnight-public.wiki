@@ -1,8 +1,10 @@
 # Managed Istio add-on
 
-* ingress, namespaces and TLS secrets (cross namespace :question: 
-  permissions :question: )
+* ingress, namespaces and TLS secrets
+** cross namespace / permissions
 
 # AKS
 
-* any incidents with node updates :question: 
+* incidents involving
+** node updates
+** control plane
