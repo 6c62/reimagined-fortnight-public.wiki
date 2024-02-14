@@ -1,4 +1,4 @@
-# Istio
+# Managed Istio add-on
 
 * ingress, namespaces and TLS secrets (cross namespace :question: 
   permissions :question: )
