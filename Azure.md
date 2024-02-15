@@ -8,3 +8,8 @@
 * incidents involving
   * node updates
   * control plane
+
+* istio.io/rev == explicit / useful for canary upgrades
+
+overlaying configmap
+
