@@ -11,9 +11,11 @@
 
 * istio.io/rev == explicit / useful for canary upgrades
 
-overlaying configmaps
+overlaying ConfigMap
 
 prepare config N+1
+
+planned maintenance AKS
 
 
 
