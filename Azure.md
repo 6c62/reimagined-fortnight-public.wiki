@@ -16,3 +16,5 @@ overlaying ConfigMap
 prepare config N+1
 
 planned maintenance AKS
+
+disruption budgets - early termination of pods
