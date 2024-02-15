@@ -16,6 +16,3 @@ overlaying ConfigMap
 prepare config N+1
 
 planned maintenance AKS
-
-
-
