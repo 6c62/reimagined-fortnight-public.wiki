@@ -11,5 +11,9 @@
 
 * istio.io/rev == explicit / useful for canary upgrades
 
-overlaying configmap
+overlaying configmaps
+
+prepare config N+1
+
+
 
