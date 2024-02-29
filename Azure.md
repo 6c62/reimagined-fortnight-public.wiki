@@ -20,3 +20,8 @@ planned maintenance AKS
 disruption budgets - early termination of pods
 
 node pool snapshots
+
+# Security Recommendations ???
+
+* egress?
+* looks like there are no default blocking policies
