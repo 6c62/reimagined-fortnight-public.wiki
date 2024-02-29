@@ -23,5 +23,9 @@ node pool snapshots
 
 # Security Recommendations ???
 
+Although not specifically Istio related, what about:
+
+* networkpolicies 
+
 * egress?
 * looks like there are no default blocking policies
